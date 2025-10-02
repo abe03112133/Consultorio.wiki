@@ -1,6 +1,6 @@
 Diagrama de flujo
 
-![Diagrama de flujo](![Diagrama de flujo](docs/df.png?raw=true)
+![Diagrama de flujo](docs/df.png?raw=true)
 
 ## 📦 Clases principales
 
