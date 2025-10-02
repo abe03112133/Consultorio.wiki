@@ -1,6 +1,8 @@
 Diagrama de flujo
 
 ![Diagrama de flujo](docs/df.png)
+![Diagrama de clases](docs/dc.png)
+![Diagrama de Pseudocodigo](docs/ps.png)
 
 ## Clases principales
 
