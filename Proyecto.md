@@ -1,5 +1,6 @@
 Diagrama de flujo
-**pendiente**
+
+![Diagrama de flujo](docs/diagrama.png)
 
 ## 📦 Clases principales
 
