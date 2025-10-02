@@ -2,7 +2,7 @@ Diagrama de flujo
 
 ![Diagrama de flujo](docs/df.png)
 
-## 📦 Clases principales
+## Clases principales
 
 ### Clase `SistemaCitasConsultorio`
 - Clase principal que gestiona la ejecución del programa y los menús según rol.
