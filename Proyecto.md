@@ -1,6 +1,6 @@
 Diagrama de flujo
 
-![Diagrama de flujo](docs/df.png)
+![Diagrama de flujo](https://github.com/abe03112133/Consultorio/blob/master/docs/df.png?raw=true)
 
 ## 📦 Clases principales
 
